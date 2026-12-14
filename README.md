@@ -4,6 +4,8 @@ Research by Jiwoon Park on the mathematical construction of the Standard Model o
 
 Contact: jp5918@princeton.edu
 
+DOI: 10.5281/zenodo.25181826
+
 ## Marginal triviality of lattice QED on a twisted torus
 
 The paper studies one Wilson electron coupled to a noncompact photon on the unit four-torus. Translation by one period in the first spatial direction reverses the sign of the photon potential and sends the electron to its charge conjugate. This removes the constant photon mode. With the bare charge $e_{\mathrm b}>0$ fixed and sufficiently small, the paper tunes the bare electron mass at each lattice spacing to obtain the same prescribed renormalised mass $m_\star>0$.
