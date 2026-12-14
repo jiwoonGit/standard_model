@@ -4,7 +4,7 @@ Research by Jiwoon Park on the mathematical construction of the Standard Model o
 
 Contact: jp5918@princeton.edu
 
-DOI: 10.5281/zenodo.25181826
+[DOI: 10.5281/zenodo.25181826](https://doi.org/10.5281/zenodo.25181825)
 
 ## Marginal triviality of lattice QED on a twisted torus
 
