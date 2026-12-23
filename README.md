@@ -6,7 +6,7 @@ Contact: jp5918@princeton.edu
 
 ## A fixed-resolution continuum limit for an electroweak model with colour on the four-torus
 
-The model has gauge group $SU(3)\times SU(2)\times U(1)$, three generations of chiral fermions and one Higgs doublet. The only Yukawa coupling is that of the top quark. The paper studies how colour affects the Higgs quartic coupling through the top quark, even though the Higgs carries no colour.
+The model has gauge group $SU(3)\times SU(2)\times U(1)$, three generations of chiral fermions and one Higgs doublet. The only Yukawa coupling is that of the top quark. 
 
 ### Tuning and continuum observables
 
@@ -17,10 +17,6 @@ The chiral weight is complex, so cancellations could make the partition function
 ### Universality and hypercharge
 
 The limits are independent of the bare Weinberg angle, the bare Yukawa and quartic ratios, and perturbations of the bare Higgs potential within the allowed ranges. At the reference resolution, the top Yukawa and Higgs quartic couplings have positive limits. The hypercharge coupling tends to zero at every fixed resolution. Expectations of contractible $U(1)$ Wilson loops tend to one, while the four cycle holonomies remain.
-
-### Chiral regulator
-
-At finite cutoff, the paper also treats compact Lie groups equipped with a homomorphism into $SU(5)$, with fermion representations induced by that map. It describes how the regulator preserves locality and exact gauge invariance, cancels local and global anomalies, and avoids fermion doublers and mirror modes. The continuum result concerns the electroweak model with colour on the unit torus. Reflection positivity and the infinite-volume limit remain open.
 
 [Read the paper (PDF)](EWc/EWc-4torus.pdf) · [LaTeX source](EWc/EWc-4torus.tex)
 
