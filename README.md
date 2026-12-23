@@ -7,6 +7,7 @@ Contact: jp5918@princeton.edu
 ## A fixed-resolution continuum limit for an electroweak model with colour on the four-torus
 
 The model has gauge group $SU(3)\times SU(2)\times U(1)$, three generations of chiral fermions and one Higgs doublet. The only Yukawa coupling is that of the top quark. 
+We give a nonperturbative resolution of the Higgs triviality problem in the electroweak theory coupled to QCD with vanishing renormalised hypercharge.
 
 ### Tuning and continuum observables
 
