@@ -4,8 +4,6 @@ Research by Jiwoon Park on the mathematical construction of the Standard Model o
 
 Contact: jp5918@princeton.edu
 
-[DOI: 10.5281/zenodo.25181826](https://doi.org/10.5281/zenodo.25181826)
-
 ## A fixed-resolution continuum limit for an electroweak model with colour on the four-torus
 
 The model has gauge group $SU(3)\times SU(2)\times U(1)$, three generations of chiral fermions and one Higgs doublet. The only Yukawa coupling is that of the top quark. 
