@@ -4,6 +4,8 @@ Research by Jiwoon Park on the mathematical construction of the Standard Model o
 
 Contact: jp5918@princeton.edu
 
+[DOI: 10.5281/zenodo.25181826](https://doi.org/10.5281/zenodo.25181826)
+
 ## A fixed-resolution continuum limit for an electroweak model with colour on the four-torus
 
 The model has gauge group $SU(3)\times SU(2)\times U(1)$, three generations of chiral fermions and one Higgs doublet. The only Yukawa coupling is that of the top quark. 
@@ -42,4 +44,4 @@ The renormalised field strength and the spinor in the averaged-path gauge, smear
 
 The author supplied the renormalisation group strategy and used AI to develop and organise the argument. See the paper for its discussion of verification.
 
-[Read the paper (PDF)](QED4D-torus.pdf) · [LaTeX source](QED4D-torus.tex) · [DOI: 10.5281/zenodo.25181826](https://doi.org/10.5281/zenodo.25181826)
+[Read the paper (PDF)](QED4D-torus.pdf) · [LaTeX source](QED4D-torus.tex)
