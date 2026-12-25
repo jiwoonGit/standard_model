@@ -1,10 +1,12 @@
 # Lattice gauge theory and the Standard Model
 
-Research by Jiwoon Park on the mathematical construction of the Standard Model of particle physics. The two manuscripts study continuum limits on the unit four-torus for an electroweak model with colour and for lattice quantum electrodynamics (QED). Each manuscript describes how the author used AI.
+Research documents for mathematical construction of the Standard Model of particle physics. The two manuscripts study continuum limits on the unit four-torus for an electroweak model with colour and for lattice quantum electrodynamics (QED). 
 
 Contact: jp5918@princeton.edu
 
 DOI: 10.5281/zenodo.25587301
+
+See individual manuscript for the AI statements.
 
 ## A fixed-resolution continuum limit for an electroweak model with colour on the four-torus
 
@@ -41,7 +43,5 @@ $$
 ### Continuum correlations
 
 The renormalised field strength and the spinor in the averaged-path gauge, smeared against smooth test functions, converge in joint moments to a free Maxwell field strength and an independent free Dirac spinor of mass $m_\star$. In particular, all mixed connected correlations and all connected correlations of order greater than two tend to zero. The infinite-volume limit remains open.
-
-The author supplied the renormalisation group strategy and used AI to develop and organise the argument. See the paper for its discussion of verification.
 
 [Read the paper (PDF)](QED4D-torus.pdf) · [LaTeX source](QED4D-torus.tex)
