@@ -7,7 +7,7 @@ Two manuscripts on continuum limits in four dimensions use nonperturbative renor
 - **QED4 (4D QED)** · [Marginal triviality and charge screening on a twisted torus](QED/QED4D-torus.pdf) · [LaTeX](QED/QED4D-torus.tex)
 - **Electroweak theory with colour** · [Fixed-resolution continuum limit on the four-torus](EWc/EWc-4torus.pdf) · [LaTeX](EWc/EWc-4torus.tex)
 
-[Repository archive v1.1.1 on Zenodo](https://doi.org/10.5281/zenodo.25587301)
+[DOI](https://doi.org/10.5281/zenodo.25587301)
 
 ## Marginal triviality of 4-dimensional lattice QED on a twisted torus at fixed weak bare charge
 
