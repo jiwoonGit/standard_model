@@ -1,0 +1,23 @@
+{
+  "title": "Lattice gauge theory and the Standard Model. QED4 marginal triviality and an electroweak model with colour",
+  "creators": [
+    {
+      "name": "Park, Jiwoon"
+    }
+  ],
+  "description": "Repository containing two manuscripts by Jiwoon Park and their LaTeX sources. The first studies charge screening and marginal triviality of four-dimensional lattice QED on a fixed twisted torus at fixed weak bare charge. The second treats a fixed-resolution continuum limit of an electroweak model with colour on a four-torus. Each manuscript describes the use of AI.",
+  "keywords": [
+    "QED4",
+    "4D QED",
+    "lattice QED",
+    "quantum electrodynamics",
+    "marginal triviality",
+    "charge screening",
+    "continuum limit",
+    "constructive quantum field theory",
+    "renormalization group",
+    "electroweak theory",
+    "Standard Model"
+  ],
+  "upload_type": "software"
+}

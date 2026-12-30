@@ -1,16 +1,44 @@
 # Lattice gauge theory and the Standard Model
 
-Research documents for mathematical construction of the Standard Model of particle physics. The two manuscripts study continuum limits on the unit four-torus for an electroweak model with colour and for lattice quantum electrodynamics (QED). 
+Jiwoon Park · [jp5918@princeton.edu](mailto:jp5918@princeton.edu)
 
-Contact: jp5918@princeton.edu
+Two manuscripts on continuum limits in four dimensions use nonperturbative renormalization group methods. Each manuscript includes an AI statement.
 
-DOI: 10.5281/zenodo.25587301
+- **QED4 (4D QED)** · [Marginal triviality and charge screening on a twisted torus](QED/QED4D-torus.pdf) · [LaTeX](QED/QED4D-torus.tex)
+- **Electroweak theory with colour** · [Fixed-resolution continuum limit on the four-torus](EWc/EWc-4torus.pdf) · [LaTeX](EWc/EWc-4torus.tex)
 
-See individual manuscript for the AI statements.
+[Repository archive v1.1.1 on Zenodo](https://doi.org/10.5281/zenodo.25587301)
+
+## Marginal triviality of 4-dimensional lattice QED on a twisted torus at fixed weak bare charge
+
+[Read the QED4 paper (PDF)](QED/QED4D-torus.pdf) · [LaTeX source](QED/QED4D-torus.tex) · [Open Quantum Problems, QF3](https://open-quantum-problems.vercel.app/p/QF3)
+
+Does the charge of an electron vanish when the ultraviolet cutoff is removed in four-dimensional QED? Theorem 1.1 addresses this question at **fixed volume and fixed sufficiently small positive bare charge**. It gives a logarithmic screening bound and identifies the free-field limit of the correlations.
+
+### Model and mass tuning
+
+The model couples one Wilson electron to a noncompact photon on the unit four-torus. Translation by one period in one spatial direction reverses the photon potential and sends the electron to its charge conjugate. This twist removes the constant photon mode. At each lattice spacing the bare mass is tuned to a prescribed positive renormalised electron mass $m_\star$.
+
+### Charge screening at fixed resolution
+
+Let $a_N=1/(Mb^N)$ with $M\ge 8$ even and $b$ sufficiently large and odd. Take $k=N-r$ for a fixed integer $r\ge 0$. The physical block spacing $s_k=1/(Mb^r)$ stays fixed. Equation (1.10) bounds the renormalised squared charge by
+
+$$
+0 < g_{k,N}^{\xi}
+\le \left(e_{\mathrm b}^{-2}+\frac{\log(s_k/a_N)}{24\pi^2}\right)^{-1}
+\longrightarrow 0
+\qquad (N\to\infty).
+$$
+
+### Continuum correlations and scope
+
+The smeared renormalised field strength and the spinor in the averaged-path gauge converge in joint moments to a free Maxwell field strength and an independent free Dirac spinor of mass $m_\star$. The infinite-volume limit and the infrared photon problem remain open.
+
+For the proof, see Theorem 1.1 (p. 5), Proposition 5.2 on the renormalization group estimates (p. 44) and Theorem 8.34 on the comparison of microscopic and blocked fields (p. 84). Page 6 describes the use of AI and the verification status.
 
 ## A fixed-resolution continuum limit for an electroweak model with colour on the four-torus
 
-The model has gauge group $SU(3)\times SU(2)\times U(1)$, three generations of chiral fermions and one Higgs doublet. The only Yukawa coupling is that of the top quark. 
+The model has gauge group $SU(3)\times SU(2)\times U(1)$, three generations of chiral fermions and one Higgs doublet. The only Yukawa coupling is that of the top quark.
 We give a nonperturbative resolution of the Higgs triviality problem in the electroweak theory coupled to QCD with vanishing renormalised hypercharge.
 
 ### Tuning and continuum observables
@@ -24,24 +52,3 @@ The chiral weight is complex, so cancellations could make the partition function
 The limits are independent of the bare Weinberg angle, the bare Yukawa and quartic ratios, and perturbations of the bare Higgs potential within the allowed ranges. At the reference resolution, the top Yukawa and Higgs quartic couplings have positive limits. The hypercharge coupling tends to zero at every fixed resolution. Expectations of contractible $U(1)$ Wilson loops tend to one, while the four cycle holonomies remain.
 
 [Read the paper (PDF)](EWc/EWc-4torus.pdf) · [LaTeX source](EWc/EWc-4torus.tex)
-
-## Marginal triviality of lattice QED on a twisted torus
-
-The paper studies one Wilson electron coupled to a noncompact photon on the unit four-torus. Translation by one period in the first spatial direction reverses the sign of the photon potential and sends the electron to its charge conjugate. This removes the constant photon mode. With the bare charge $e_{\mathrm b}>0$ fixed and sufficiently small, the paper tunes the bare electron mass at each lattice spacing to obtain the same prescribed renormalised mass $m_\star>0$.
-
-### Charge screening at fixed resolution
-
-The microscopic lattice spacing is $a_N=1/(Mb^N)$, where $M\ge 8$ is even and the block factor $b$ is a sufficiently large odd integer. After $k=N-r$ block transformations, the spacing is $s_k=1/(Mb^r)$. For each fixed integer $r\ge 0$, the paper gives the following bound on the renormalised squared charge at that resolution.
-
-$$
-0 < e_{\mathrm R,k}^{\,2}
-\le \left(e_{\mathrm b}^{-2}+\frac{\log(s_k/a_N)}{24\pi^2}\right)^{-1}
-\longrightarrow 0
-\qquad (N\to\infty).
-$$
-
-### Continuum correlations
-
-The renormalised field strength and the spinor in the averaged-path gauge, smeared against smooth test functions, converge in joint moments to a free Maxwell field strength and an independent free Dirac spinor of mass $m_\star$. In particular, all mixed connected correlations and all connected correlations of order greater than two tend to zero. The infinite-volume limit remains open.
-
-[Read the paper (PDF)](QED4D-torus.pdf) · [LaTeX source](QED4D-torus.tex)
