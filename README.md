@@ -11,8 +11,6 @@ Two manuscripts on continuum limits in four dimensions use nonperturbative renor
 
 ## Marginal triviality of 4-dimensional lattice QED on a twisted torus at fixed weak bare charge
 
-[Read the QED4 paper (PDF)](QED/QED4D-torus.pdf) · [LaTeX source](QED/QED4D-torus.tex)
-
 Does the charge of an electron vanish when the ultraviolet cutoff is removed in four-dimensional QED? Theorem 1.1 addresses this question at **fixed volume and fixed sufficiently small positive bare charge**. It gives a logarithmic screening bound and identifies the free-field limit of the correlations.
 
 ### Model and mass tuning
@@ -35,6 +33,8 @@ $$
 The smeared renormalised field strength and the spinor in the averaged-path gauge converge in joint moments to a free Maxwell field strength and an independent free Dirac spinor of mass $m_\star$. The infinite-volume limit and the infrared photon problem remain open.
 
 For the proof, see Theorem 1.1 (p. 5), Proposition 5.2 on the renormalization group estimates (p. 44) and Theorem 8.34 on the comparison of microscopic and blocked fields (p. 84). Page 6 describes the use of AI and the verification status.
+
+[QED4 paper (PDF)](QED/QED4D-torus.pdf) · [LaTeX source](QED/QED4D-torus.tex)
 
 ## A fixed-resolution continuum limit for an electroweak model with colour on the four-torus
 
