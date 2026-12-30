@@ -11,8 +11,6 @@ Two manuscripts on continuum limits in four dimensions use nonperturbative renor
 
 ## Marginal triviality of 4-dimensional lattice QED on a twisted torus at fixed weak bare charge
 
-Does the charge of an electron vanish when the ultraviolet cutoff is removed in four-dimensional QED? Theorem 1.1 addresses this question at fixed volume and fixed sufficiently small positive bare charge. It gives a logarithmic screening bound and identifies the free-field limit of the correlations.
-
 ### Model and mass tuning
 
 The model couples one Wilson electron to a noncompact photon on the unit four-torus. Translation by one period in one spatial direction reverses the photon potential and sends the electron to its charge conjugate. This twist removes the constant photon mode. At each lattice spacing the bare mass is tuned to a prescribed positive renormalised electron mass $m_\star$.
