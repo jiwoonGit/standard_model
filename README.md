@@ -11,7 +11,7 @@ Two manuscripts on continuum limits in four dimensions use nonperturbative renor
 
 ## Marginal triviality of 4-dimensional lattice QED on a twisted torus at fixed weak bare charge
 
-[Read the QED4 paper (PDF)](QED/QED4D-torus.pdf) · [LaTeX source](QED/QED4D-torus.tex) · [Open Quantum Problems, QF3](https://open-quantum-problems.vercel.app/p/QF3)
+[Read the QED4 paper (PDF)](QED/QED4D-torus.pdf) · [LaTeX source](QED/QED4D-torus.tex)
 
 Does the charge of an electron vanish when the ultraviolet cutoff is removed in four-dimensional QED? Theorem 1.1 addresses this question at **fixed volume and fixed sufficiently small positive bare charge**. It gives a logarithmic screening bound and identifies the free-field limit of the correlations.
 
